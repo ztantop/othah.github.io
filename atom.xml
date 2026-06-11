@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>tan</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://ztantop.github.io/icon.png</icon>
+  <id>https://ztantop.github.io/</id>
+  <link href="https://ztantop.github.io/" rel="alternate"/>
+  <link href="https://ztantop.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, tan</rights>
+  <subtitle>Never Settle</subtitle>
+  <title>代码侦探</title>
+  <updated>2026-06-08T11:06:38.145Z</updated>
+  <entry>
+    <author>
+      <name>tan</name>
+    </author>
+    <category term="Book" scheme="https://ztantop.github.io/categories/Book/"/>
+    <category term="Book" scheme="https://ztantop.github.io/tags/Book/"/>
+    <id>https://ztantop.github.io/2025/11/2025110102book/</id>
+    <link href="https://ztantop.github.io/2025/11/2025110102book/"/>
+    <published>2025-11-01T10:11:36.000Z</published>
+    <summary>
+      <![CDATA[<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="https://code.ztan.top/hexo/pic/20251101/2025110102book01.png"
+                      alt="封面"
+                ></p>]]>
+    </summary>
+    <title>朝花夕拾-杂记</title>
+    <updated>2026-06-08T11:06:38.145Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>tan</name>
+    </author>
+    <category term="Soft" scheme="https://ztantop.github.io/categories/Soft/"/>
+    <category term="Soft" scheme="https://ztantop.github.io/tags/Soft/"/>
+    <category term="Nginx" scheme="https://ztantop.github.io/tags/Nginx/"/>
+    <id>https://ztantop.github.io/2025/11/2025110101code/</id>
+    <link href="https://ztantop.github.io/2025/11/2025110101code/"/>
+    <published>2025-11-01T09:20:28.000Z</published>
+    <summary>
+      <![CDATA[<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="https://code.ztan.top/hexo/pic/20251101/2025110101code01.png"
+                      alt="封面"
+                ></p>
+<p>Nginx 下载与安装，SSL 证书的配置。</p>]]>
+    </summary>
+    <title>Linux 系统下安装配置 Nginx</title>
+    <updated>2026-06-08T11:06:34.380Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>tan</name>
+    </author>
+    <category term="Soft" scheme="https://ztantop.github.io/categories/Soft/"/>
+    <category term="Soft" scheme="https://ztantop.github.io/tags/Soft/"/>
+    <category term="Git" scheme="https://ztantop.github.io/tags/Git/"/>
+    <id>https://ztantop.github.io/2025/10/2025102901code/</id>
+    <link href="https://ztantop.github.io/2025/10/2025102901code/"/>
+    <published>2025-10-29T08:49:46.000Z</published>
+    <summary>
+      <![CDATA[<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="https://code.ztan.top/hexo/pic/20251029/2025102901code01.png"
+                      alt="封面"
+                ></p>
+<p>Git 在 Windows 下 Checkout 项目时报 “Filename too long” 错误的解决方法。</p>]]>
+    </summary>
+    <title>解决 Git Filename too long 错误</title>
+    <updated>2026-06-08T11:06:32.578Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>tan</name>
+    </author>
+    <category term="Soft" scheme="https://ztantop.github.io/categories/Soft/"/>
+    <category term="Database" scheme="https://ztantop.github.io/tags/Database/"/>
+    <category term="Soft" scheme="https://ztantop.github.io/tags/Soft/"/>
+    <id>https://ztantop.github.io/2025/10/2025102601code/</id>
+    <link href="https://ztantop.github.io/2025/10/2025102601code/"/>
+    <published>2025-10-26T08:49:46.000Z</published>
+    <summary>
+      <![CDATA[<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="https://code.ztan.top/hexo/pic/20251026/2025102601code01.png"
+                      alt="封面"
+                ></p>
+<p>MariaDB 数据库常用命令：设置字符集、创建用户赋予权限。</p>]]>
+    </summary>
+    <title>MariaDB 数据库</title>
+    <updated>2026-06-08T11:06:27.323Z</updated>
+  </entry>
+</feed>
